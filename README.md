@@ -2,7 +2,7 @@
 
 *Auto generated with ❤️ using [Codeforces Submission Fetcher](https://github.com/Andrew-Velox/Codeforces-Submission-Fetcher-Extension)*
 
-## Introduction
+## Introduction.
 
 A repository to keep track of problem solving practice, containing solutions from platforms:
 
