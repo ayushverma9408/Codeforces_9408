@@ -1,3 +1,87 @@
+<div align="center">
+
+# Codeforces 9408
+
+### Competitive Programming • Contest Practice • Algorithmic Thinking
+
+[![Codeforces](https://img.shields.io/badge/Codeforces-mereko__kya__matlab__bhai-1f8acb?logo=codeforces&logoColor=white)](https://codeforces.com/profile/mereko_kya_matlab_bhai)
+[![GitHub](https://img.shields.io/badge/GitHub-Codeforces__9408-181717?logo=github)](https://github.com/ayushverma9408/Codeforces_9408)
+[![Languages](https://img.shields.io/badge/Languages-Python%203%20%7C%20C++20%20%7C%20C++23-blue)](https://github.com/ayushverma9408/Codeforces_9408)
+
+**My Codeforces practice archive** — contest submissions, problem-solving experiments, and a record of progress through increasingly challenging problems.
+
+[Codeforces Profile](https://codeforces.com/profile/mereko_kya_matlab_bhai) · [All Submissions](#codeforces-submissions)
+
+</div>
+
+---
+
+## Profile
+
+| Field | Details |
+|---|---|
+| Codeforces handle | [`mereko_kya_matlab_bhai`](https://codeforces.com/profile/mereko_kya_matlab_bhai) |
+| Practice repository | [`Codeforces_9408`](https://github.com/ayushverma9408/Codeforces_9408) |
+| Main language in archived submissions | Python 3 |
+| Other languages present | C++20, C++23 |
+| Archive size | **177 indexed submissions** |
+| Latest date in the current generated archive | **6 July 2026** |
+
+> Rating, rank, maximum rating, and contest history are intentionally linked to the live Codeforces profile rather than hard-coded here. Those values can change after rated contests.
+
+## Repository organization
+
+Solutions are grouped into folders by Codeforces problem difficulty rating:
+
+| Folder | Intended difficulty |
+|---|---:|
+| `codeforces/800` | 800 |
+| `codeforces/900` | 900 |
+| `codeforces/1000`–`codeforces/2000` | Corresponding problem rating |
+| `codeforces/2800` | 2800 |
+| `codeforces/unknown` | Rating not available in the generated metadata |
+
+Each rating folder has its own README index. The root submission table below remains the chronological, auto-generated record and preserves links to the original Codeforces submissions.
+
+## Practice focus
+
+The archived problem tags show recurring practice in:
+
+- **Implementation and constructive algorithms**
+- **Greedy algorithms and sorting**
+- **Mathematics and number theory**
+- **Strings, arrays, and two pointers**
+- **Binary search and data structures**
+- **Dynamic programming**
+- **Graphs, games, and bitmasks**
+
+These are tags recorded by Codeforces for the listed problems, not a claim of mastery. Use them to identify patterns for revision and targeted practice.
+
+## Recommended solution write-up standard
+
+For problems added manually or revisited for learning, use this structure:
+
+1. Problem link, contest and problem index.
+2. Difficulty rating and official tags.
+3. Key observation / intuition.
+4. Approach and correctness reasoning.
+5. Complexity analysis.
+6. Clean implementation.
+7. Dry run for non-trivial logic.
+8. Common mistakes and edge cases.
+
+Keep the accepted submission unchanged when adding an explanatory version; label alternative or revised implementations clearly.
+
+## Keeping the archive current
+
+- [ ] Refresh the generated submission table periodically.
+- [ ] Keep problem-rating folders consistent with the official problem rating.
+- [ ] Add explanations for selected problems instead of relying only on raw submissions.
+- [ ] Track contest performance and rating milestones through the live profile.
+- [ ] Prefer C++ for new DSA/contest practice where appropriate, while retaining historical Python submissions.
+
+---
+
 ## Codeforces Submissions
 
 *Auto generated with ❤️ using [Codeforces Submission Fetcher](https://github.com/Andrew-Velox/Codeforces-Submission-Fetcher-Extension)*
